@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealProof - Black Friday deals, read and checked by hand</title>
+<meta name="description" content="A static finder of real Black Friday and Cyber Monday 2026 deals. Every price was read on a store page or a named deals source on Black Friday itself, with the source and the check time printed on the card.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">&#10003;</span>
+      <span class="brand-name">DealProof</span>
+    </a>
+    <p class="head-tag">Black Friday deals, read and checked by hand.<br>
+    <span class="head-sub">Every price below was read today, 28 November 2026, at the store named on the card or in a deals source that names it. The source and the check time travel with the deal.</span></p>
+  </div>
+  <div class="wrap" id="totals" aria-label="Board totals"></div>
+</header>
+
+<main class="wrap" id="app" tabindex="-1"></main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <h2>How this board was built</h2>
+    <p>An agent read each price on Black Friday itself: on the store's own page where it could be read, otherwise in a named deals roundup that names the store. A deal is listed only when both its sale price and its usual price were seen on that page. Where a roundup did not expose the store's own product link, the card links to the source page and says so.</p>
+    <p>Verdicts are the checker's honest read of the evidence: <strong>True low</strong> for a record or near-record price, <strong>Strong deal</strong> for a deep genuine cut, <strong>Routine sale</strong> for a modest or always-on discount, and <strong>Check the math</strong> where the "usual" price looks padded. The routine and padded ones stay on the board, labelled: a finder that only shows wins is not honest.</p>
+    <p>Prices were live when checked and can move or sell out. Store links open the store (or the source page, where the card says so); nothing on this page loads from anywhere else.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
